@@ -6,7 +6,7 @@ ChinaEye is a free/open-source browser extension that allows users to experience
 
 #### How does ChinaEye's search keyword testing work?
 
-ChinaEye marks a search results page as blocked if the search terms match an entry in the keyword list([here](https://github.com/dhowe/ChinaEye/blob/master/sensitiveKeywords.txt)). The list is based on [a set of censored keywords](https://github.com/jasonqng/chinese-keywords) aggregated by [Jason Q. Ng](http://www.jasonqng.com/) and [latest research results](https://github.com/citizenlab/chat-censorship) from [CitizenLab](https://citizenlab.org/).
+ChinaEye marks a search results page as blocked if the search terms match an entry in the keyword list ([here](https://github.com/dhowe/ChinaEye/blob/master/sensitiveKeywords.txt)). The list is based on [a set of censored keywords](https://github.com/jasonqng/chinese-keywords) aggregated by [Jason Q. Ng](http://www.jasonqng.com/) and [latest research results](https://github.com/citizenlab/chat-censorship) from [CitizenLab](https://citizenlab.org/).
 
 #### How does ChinaEye's page testing work?
 
