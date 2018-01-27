@@ -11,3 +11,8 @@ ChinaEye marks a search results page as blocked if the search terms match an ent
 #### How does ChinaEye's page testing work?
 
 For pages that are not search result pages, ChinaEye will check the page domain via the http://www.greatfirewallofchina.org/ site, and then mark the page as blocked if all servers fail to reach the domain.
+
+#### What is ChinaEye's Privacy Policy?
+
+
+
