@@ -14,5 +14,7 @@ For pages that are not search result pages, ChinaEye will check the page domain 
 
 #### What is ChinaEye's Privacy Policy?
 
+https://github.com/dhowe/ChinaEye/wiki
+
 
 
