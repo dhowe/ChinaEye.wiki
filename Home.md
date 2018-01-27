@@ -14,7 +14,7 @@ For pages that are not search result pages, ChinaEye will check the page domain 
 
 #### What is ChinaEye's Privacy Policy?
 
-ChinaEye does not collect any data about you or your browsing behavior. ChinaEye has no home server and there are no analytic hooks of any kind in the code. ChinaEye stores all of the data required for its operation in your browser's local storage. ChinaEye does not transmit this information to any servers or third parties. For the full privacy policy, see [this page](https://github.com/dhowe/ChinaEye/wiki/Privacy-Policy)
+ChinaEye does not collect any data about you or your browsing behavior. ChinaEye has no home server and there are no analytic hooks of any kind in the code. ChinaEye stores all of the data required for its operation in your browser's local storage. ChinaEye does not transmit this information to any servers or third parties. For the full privacy policy, see [this page](https://github.com/dhowe/ChinaEye/wiki/Privacy-Policy).
 
 
 
